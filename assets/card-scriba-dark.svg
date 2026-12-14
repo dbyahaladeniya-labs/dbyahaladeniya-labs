@@ -1,11 +1,19 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="600" height="230" viewBox="0 0 600 230" role="img" aria-label="Scriba">
-  <rect x="0.5" y="0.5" width="599" height="229" rx="16" fill="#161b22" stroke="#30363d"/>
-  <rect x="0" y="24" width="5" height="54" rx="2.5" fill="#f59e0b"/>
-  <g transform="translate(32 34)"><rect x="0.5" y="0.5" width="39" height="39" rx="10" fill="none" stroke="#f59e0b" stroke-width="2.5"/>
-  <rect x="15" y="8" width="10" height="17" rx="5" fill="#e6edf3"/><path d="M10 20a10 10 0 0 0 20 0M20 30v4" stroke="#e6edf3" stroke-width="2.2" fill="none" stroke-linecap="round"/></g>
-  <text x="88" y="64" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="26" font-weight="700" fill="#e6edf3">Scriba</text>
-  <rect x="451.8" y="30" width="124.19999999999999" height="26" rx="13" fill="#f59e0b" fill-opacity="0.15" stroke="#f59e0b"/>
-  <circle cx="465.8" cy="43" r="4" fill="#f59e0b"/>
-  <text x="475.8" y="48" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="600" fill="#f59e0b">In progress</text>
-  <text x="32" y="118" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#8b949e">Push-to-talk dictation for Windows that types</text><text x="32" y="144" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#8b949e">into any text field, with Groq as its engine.</text><rect x="32" y="172" width="81.39999999999999" height="28" rx="14" fill="none" stroke="#30363d"/><text x="44" y="191" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#8b949e">Windows</text><rect x="121.39999999999999" y="172" width="138.79999999999998" height="28" rx="14" fill="none" stroke="#30363d"/><text x="133.39999999999998" y="191" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#8b949e">Speech to text</text><rect x="268.2" y="172" width="56.8" height="28" rx="14" fill="none" stroke="#30363d"/><text x="280.2" y="191" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#8b949e">Groq</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="252" viewBox="0 0 600 252" role="img" aria-label="Scriba. Push-to-talk dictation for Windows that types into any text field, with Groq as its engine.">
+<style>@media (prefers-reduced-motion: reduce){*{animation:none!important}}</style>
+<defs><linearGradient id="cg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#111b29"/><stop offset="1" stop-color="#0d1420"/></linearGradient>
+<radialGradient id="cgl" cx="0.05" cy="0" r="0.7"><stop offset="0" stop-color="#f59e0b" stop-opacity="0.22"/><stop offset="1" stop-color="#f59e0b" stop-opacity="0"/></radialGradient></defs>
+<rect x=".75" y=".75" width="598.5" height="250.5" rx="16" fill="url(#cg)" stroke="#1e2a3a" stroke-width="1.5"/>
+<rect x=".75" y=".75" width="598.5" height="250.5" rx="16" fill="url(#cgl)"/>
+<g stroke="#f59e0b" stroke-width="2" fill="none" stroke-linecap="round">
+<path d="M10 24V10H24"/><path d="M576 10H590V24"/>
+<path d="M590 228V242H576"/><path d="M24 242H10V228"/></g>
+<g transform="translate(32 36)"><rect width="52" height="52" rx="12" fill="#f59e0b" fill-opacity="0.14" stroke="#f59e0b" stroke-opacity="0.5"/><g transform="translate(26 26)" fill="none" stroke-linecap="round"><rect x="-6" y="-15" width="12" height="20" rx="6" fill="#e6edf3"/>
+<path d="M-11 0a11 11 0 0 0 22 0M0 11v5" stroke="#e6edf3" stroke-width="2.2"/><path d="M-17 -6v6M17 -6v6" stroke="#f59e0b" stroke-width="2.2"/></g></g>
+<text x="100" y="58" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" font-weight="600" letter-spacing="2.5" fill="#f59e0b">DESKTOP APP</text>
+<text x="100" y="84" font-family="'Segoe UI', 'Inter', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="26" font-weight="700" fill="#e6edf3">Scriba</text>
+<rect x="445.1" y="34" width="126.9" height="28" rx="14" fill="#f59e0b" fill-opacity="0.12" stroke="#f59e0b" stroke-opacity="0.6"/>
+<circle cx="461.1" cy="48" r="4" fill="#f59e0b"/>
+<circle cx="461.1" cy="48" r="4" fill="none" stroke="#f59e0b" stroke-width="2"><animate attributeName="r" values="4;10" dur="2s" repeatCount="indefinite"/><animate attributeName="opacity" values=".8;0" dur="2s" repeatCount="indefinite"/></circle>
+<text x="473.1" y="52.5" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" font-weight="600" fill="#f59e0b">IN PROGRESS</text>
+<text x="32" y="136" font-family="'Segoe UI', 'Inter', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#8b98a9">Push-to-talk dictation for Windows that types</text><text x="32" y="162" font-family="'Segoe UI', 'Inter', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#8b98a9">into any text field, with Groq as its engine.</text><rect x="32" y="196" width="79.30000000000001" height="28" rx="6" fill="#111b29" stroke="#1e2a3a"/><text x="44" y="215" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" fill="#8b98a9">Windows</text><rect x="119.30000000000001" y="196" width="134.60000000000002" height="28" rx="6" fill="#111b29" stroke="#1e2a3a"/><text x="131.3" y="215" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" fill="#8b98a9">Speech to text</text><rect x="261.90000000000003" y="196" width="55.6" height="28" rx="6" fill="#111b29" stroke="#1e2a3a"/><text x="273.90000000000003" y="215" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" fill="#8b98a9">Groq</text>
 </svg>

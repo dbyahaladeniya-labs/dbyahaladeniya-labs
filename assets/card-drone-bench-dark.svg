@@ -1,14 +1,20 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="600" height="230" viewBox="0 0 600 230" role="img" aria-label="Drone Detection Bench">
-  <rect x="0.5" y="0.5" width="599" height="229" rx="16" fill="#161b22" stroke="#30363d"/>
-  <rect x="0" y="24" width="5" height="54" rx="2.5" fill="#22d3ee"/>
-  <g transform="translate(32 34)"><g stroke="#22d3ee" stroke-width="2.5" fill="none" stroke-linecap="round">
-    <path d="M0 10V0H10"/><path d="M30 0H40V10"/>
-    <path d="M40 30V40H30"/><path d="M10 40H0V30"/></g>
-  <g stroke="#e6edf3" stroke-width="2" fill="none"><path d="M12 14L28 26M28 14L12 26"/></g>
-  <g fill="#e6edf3"><circle cx="12" cy="14" r="4"/><circle cx="28" cy="14" r="4"/><circle cx="12" cy="26" r="4"/><circle cx="28" cy="26" r="4"/><rect x="16.5" y="16.5" width="7" height="7" rx="2" fill="#22d3ee"/></g></g>
-  <text x="88" y="64" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="26" font-weight="700" fill="#e6edf3">Drone Detection Bench</text>
-  <rect x="468.2" y="30" width="107.8" height="26" rx="13" fill="#22d3ee" fill-opacity="0.15" stroke="#22d3ee"/>
-  <circle cx="482.2" cy="43" r="4" fill="#22d3ee"/>
-  <text x="492.2" y="48" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="600" fill="#22d3ee">Demo soon</text>
-  <text x="32" y="118" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#8b949e">A computer vision bench for detecting</text><text x="32" y="144" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#8b949e">and classifying drones.</text><rect x="32" y="172" width="73.19999999999999" height="28" rx="14" fill="none" stroke="#30363d"/><text x="44" y="191" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#8b949e">Python</text><rect x="113.19999999999999" y="172" width="81.39999999999999" height="28" rx="14" fill="none" stroke="#30363d"/><text x="125.19999999999999" y="191" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#8b949e">PyTorch</text><rect x="202.59999999999997" y="172" width="56.8" height="28" rx="14" fill="none" stroke="#30363d"/><text x="214.59999999999997" y="191" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#8b949e">YOLO</text><rect x="267.4" y="172" width="73.19999999999999" height="28" rx="14" fill="none" stroke="#30363d"/><text x="279.4" y="191" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#8b949e">OpenCV</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="252" viewBox="0 0 600 252" role="img" aria-label="Drone Detection Bench. A computer vision bench for detecting and classifying drones.">
+<style>@media (prefers-reduced-motion: reduce){*{animation:none!important}}</style>
+<defs><linearGradient id="cg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#111b29"/><stop offset="1" stop-color="#0d1420"/></linearGradient>
+<radialGradient id="cgl" cx="0.05" cy="0" r="0.7"><stop offset="0" stop-color="#22d3ee" stop-opacity="0.22"/><stop offset="1" stop-color="#22d3ee" stop-opacity="0"/></radialGradient></defs>
+<rect x=".75" y=".75" width="598.5" height="250.5" rx="16" fill="url(#cg)" stroke="#1e2a3a" stroke-width="1.5"/>
+<rect x=".75" y=".75" width="598.5" height="250.5" rx="16" fill="url(#cgl)"/>
+<g stroke="#22d3ee" stroke-width="2" fill="none" stroke-linecap="round">
+<path d="M10 24V10H24"/><path d="M576 10H590V24"/>
+<path d="M590 228V242H576"/><path d="M24 242H10V228"/></g>
+<g transform="translate(32 36)"><rect width="52" height="52" rx="12" fill="#22d3ee" fill-opacity="0.14" stroke="#22d3ee" stroke-opacity="0.5"/><g transform="translate(26 26)" stroke="#e6edf3" stroke-width="2" fill="none" stroke-linecap="round">
+<path d="M-9 -9L9 9M9 -9L-9 9"/><circle cx="-10" cy="-10" r="5"/><circle cx="10" cy="-10" r="5"/><circle cx="-10" cy="10" r="5"/><circle cx="10" cy="10" r="5"/></g>
+<rect x="21" y="21" width="10" height="10" rx="2.5" fill="#22d3ee"/></g>
+<text x="100" y="58" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" font-weight="600" letter-spacing="2.5" fill="#22d3ee">COMPUTER VISION</text>
+<text x="100" y="84" font-family="'Segoe UI', 'Inter', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="26" font-weight="700" fill="#e6edf3">Drone Detection Bench</text>
+<rect x="460.9" y="34" width="111.10000000000001" height="28" rx="14" fill="#22d3ee" fill-opacity="0.12" stroke="#22d3ee" stroke-opacity="0.6"/>
+<circle cx="476.9" cy="48" r="4" fill="#22d3ee"/>
+<circle cx="476.9" cy="48" r="4" fill="none" stroke="#22d3ee" stroke-width="2"><animate attributeName="r" values="4;10" dur="2s" repeatCount="indefinite"/><animate attributeName="opacity" values=".8;0" dur="2s" repeatCount="indefinite"/></circle>
+<text x="488.9" y="52.5" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" font-weight="600" fill="#22d3ee">DEMO SOON</text>
+<text x="32" y="136" font-family="'Segoe UI', 'Inter', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#8b98a9">A computer vision bench for detecting</text><text x="32" y="162" font-family="'Segoe UI', 'Inter', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#8b98a9">and classifying drones.</text><rect x="32" y="196" width="71.4" height="28" rx="6" fill="#111b29" stroke="#1e2a3a"/><text x="44" y="215" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" fill="#8b98a9">Python</text><rect x="111.4" y="196" width="79.30000000000001" height="28" rx="6" fill="#111b29" stroke="#1e2a3a"/><text x="123.4" y="215" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" fill="#8b98a9">PyTorch</text><rect x="198.70000000000002" y="196" width="55.6" height="28" rx="6" fill="#111b29" stroke="#1e2a3a"/><text x="210.70000000000002" y="215" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" fill="#8b98a9">YOLO</text><rect x="262.3" y="196" width="71.4" height="28" rx="6" fill="#111b29" stroke="#1e2a3a"/><text x="274.3" y="215" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" fill="#8b98a9">OpenCV</text>
 </svg>
