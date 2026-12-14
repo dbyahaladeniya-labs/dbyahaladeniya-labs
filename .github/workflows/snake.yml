@@ -25,7 +25,9 @@ jobs:
 
       - name: Push to the output branch
         run: |
-          cd dist
+          mkdir -p ../snake-out
+          cp dist/*.svg ../snake-out/
+          cd ../snake-out
           git init -q
           git checkout -q -b output
           git config user.name "github-actions[bot]"
