@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="230" viewBox="0 0 600 230" role="img" aria-label="Drone Detection Bench">
+  <rect x="0.5" y="0.5" width="599" height="229" rx="16" fill="#161b22" stroke="#30363d"/>
+  <rect x="0" y="24" width="5" height="54" rx="2.5" fill="#22d3ee"/>
+  <g transform="translate(32 34)"><g stroke="#22d3ee" stroke-width="2.5" fill="none" stroke-linecap="round">
+    <path d="M0 10V0H10"/><path d="M30 0H40V10"/>
+    <path d="M40 30V40H30"/><path d="M10 40H0V30"/></g>
+  <g stroke="#e6edf3" stroke-width="2" fill="none"><path d="M12 14L28 26M28 14L12 26"/></g>
+  <g fill="#e6edf3"><circle cx="12" cy="14" r="4"/><circle cx="28" cy="14" r="4"/><circle cx="12" cy="26" r="4"/><circle cx="28" cy="26" r="4"/><rect x="16.5" y="16.5" width="7" height="7" rx="2" fill="#22d3ee"/></g></g>
+  <text x="88" y="64" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="26" font-weight="700" fill="#e6edf3">Drone Detection Bench</text>
+  <rect x="468.2" y="30" width="107.8" height="26" rx="13" fill="#22d3ee" fill-opacity="0.15" stroke="#22d3ee"/>
+  <circle cx="482.2" cy="43" r="4" fill="#22d3ee"/>
+  <text x="492.2" y="48" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="600" fill="#22d3ee">Demo soon</text>
+  <text x="32" y="118" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#8b949e">A computer vision bench for detecting</text><text x="32" y="144" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#8b949e">and classifying drones.</text><rect x="32" y="172" width="73.19999999999999" height="28" rx="14" fill="none" stroke="#30363d"/><text x="44" y="191" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#8b949e">Python</text><rect x="113.19999999999999" y="172" width="81.39999999999999" height="28" rx="14" fill="none" stroke="#30363d"/><text x="125.19999999999999" y="191" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#8b949e">PyTorch</text><rect x="202.59999999999997" y="172" width="56.8" height="28" rx="14" fill="none" stroke="#30363d"/><text x="214.59999999999997" y="191" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#8b949e">YOLO</text><rect x="267.4" y="172" width="73.19999999999999" height="28" rx="14" fill="none" stroke="#30363d"/><text x="279.4" y="191" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#8b949e">OpenCV</text>
+</svg>
