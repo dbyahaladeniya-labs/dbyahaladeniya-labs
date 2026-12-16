@@ -33,6 +33,6 @@ I'm Deelaka. I build things. When a problem catches my interest I work on it unt
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/h-activity-dark.svg"><img src="assets/h-activity-light.svg" alt="Activity" width="100%"></picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/dbyahaladeniya-labs/dbyahaladeniya-labs/output/github-snake-dark.svg">
-  <img src="https://raw.githubusercontent.com/dbyahaladeniya-labs/dbyahaladeniya-labs/output/github-snake.svg" alt="Contribution graph snake animation" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/deelaka-builds/deelaka-builds/output/github-snake-dark.svg">
+  <img src="https://raw.githubusercontent.com/deelaka-builds/deelaka-builds/output/github-snake.svg" alt="Contribution graph snake animation" width="100%">
 </picture>
